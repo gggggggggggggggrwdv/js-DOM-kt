@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking - Neon Voyages</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="page-booking">
+    <div class="parallax-bg" style="background-image: url('assets/crystal_planet_1776986307047.png'); opacity: 0.1"></div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="booking.html">Booking</a>
+    </nav>
+    <div class="container">
+        <form class="booking-form">
+            <div class="input-group">
+                <label for="name">PASSENGER ID</label>
+                <input type="text" id="name" required autocomplete="off" placeholder="Enter ID">
+            </div>
+            <div class="input-group">
+                <label for="destination">TARGET COORD</label>
+                <input type="text" id="destination" required autocomplete="off" placeholder="Planet selection">
+            </div>
+            <div class="input-group">
+                <label for="passengers">CREW SIZE: <span id="passCount" style="color: var(--neon-pink); font-family: var(--font-display);">1</span></label>
+                <input type="range" id="passengers" min="1" max="10" value="1">
+            </div>
+            <div class="input-group">
+                <label>SELECT PASSENGER AVATAR</label>
+                <div class="image-picker" id="avatar-picker">
+                    <img src="assets/avatar_astronaut_1776986791868.png" alt="Astronaut" data-avatar="astronaut" class="avatar-option">
+                    <img src="assets/avatar_robot_1776986808210.png" alt="Robot" data-avatar="robot" class="avatar-option">
+                    <img src="assets/avatar_pilot_1776986823067.png" alt="Pilot" data-avatar="pilot" class="avatar-option">
+                </div>
+                <input type="hidden" id="selected-avatar" value="">
+            </div>
+
+            <button type="submit" class="btn-submit">INITIATE LAUNCH</button>
+        </form>
+
+        <div class="accordion-container">
+            <h2 style="color: var(--neon-blue); text-shadow: 0 0 10px var(--neon-blue); text-align: center; margin-bottom: 1rem;">FAQ</h2>
+            <div class="accordion-item">
+                <button class="accordion-btn">What forms of ID are accepted?</button>
+                <div class="accordion-content">
+                    <p>We accept Galactic Federation Passports, Cybernetic implants scanning, or standard Earth IDs.</p>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <button class="accordion-btn">Is hyper-sleep required for Cryo-7?</button>
+                <div class="accordion-content">
+                    <p>Yes. Due to the extreme distance, passengers will be placed in secure hyper-sleep pods for precisely 12 standard days.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="instructions" style="position: relative; margin-top: 2rem;">Type in fields to trigger <span class="key">Terminal Effect</span></div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
